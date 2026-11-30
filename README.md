@@ -24,6 +24,6 @@ All six functional tests passed. See `docs/` and `screenshots/`.
 This is a development configuration (`start-dev`): no TLS, demo accounts, in-memory database. Do not use in production. No secrets are stored in this repository.
 
 ## Demo
-[YouTube / Drive link]
+https://drive.google.com/file/d/1FuF3zCQZIWjzX2mfSHdje7CgSIeJIaZP/view?usp=sharing
 
 Author: Yogesh Bansode
